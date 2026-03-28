@@ -1,0 +1,9 @@
+Course: CS201 - Data Structures
+
+Prerequisites:
+- CS101 with minimum grade C
+
+Description:
+Stacks, queues, linked lists, trees, graphs.
+
+Credits: 4

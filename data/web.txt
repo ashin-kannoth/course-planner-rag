@@ -1,0 +1,9 @@
+Course: CS308 - Web Development
+
+Prerequisites:
+- CS101 (Programming in C)
+
+Description:
+Frontend and backend web development including HTML, CSS, JavaScript, and server-side programming.
+
+Credits: 3

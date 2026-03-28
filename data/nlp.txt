@@ -1,0 +1,9 @@
+Course: CS404 - Natural Language Processing
+
+Prerequisites:
+- CS402 (Machine Learning)
+
+Description:
+Text processing, language models, sentiment analysis, and NLP techniques.
+
+Credits: 3

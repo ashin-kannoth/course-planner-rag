@@ -1,0 +1,9 @@
+Course: CS403 - Deep Learning
+
+Prerequisites:
+- CS402 (Machine Learning)
+
+Description:
+Neural networks, CNNs, RNNs, and deep learning frameworks.
+
+Credits: 4

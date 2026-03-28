@@ -1,0 +1,9 @@
+Course: CS409 - Mobile Application Development
+
+Prerequisites:
+- CS306 (Software Engineering)
+
+Description:
+Design and development of mobile applications using modern frameworks and tools.
+
+Credits: 3

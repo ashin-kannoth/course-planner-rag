@@ -1,0 +1,12 @@
+Course: CS303 - Operating Systems
+
+Prerequisites:
+- CS201 (Data Structures)
+
+Co-requisite:
+- CS202 (Computer Organization)
+
+Description:
+Concepts of operating systems including process management, memory management, file systems, and scheduling.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS306 - Software Engineering
+
+Prerequisites:
+- CS201
+
+Description:
+Software development lifecycle, agile methodologies, testing, and project management.
+
+Credits: 3

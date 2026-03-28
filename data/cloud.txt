@@ -1,0 +1,9 @@
+Course: CS404 - Cloud Computing
+
+Prerequisites:
+- CS303 (Operating Systems)
+
+Description:
+Cloud architecture, virtualization, distributed systems, and cloud services.
+
+Credits: 3

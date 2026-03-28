@@ -1,0 +1,9 @@
+Course: CS405 - Cyber Security
+
+Prerequisites:
+- CS304 (Computer Networks)
+
+Description:
+Security fundamentals, encryption, authentication, and network security.
+
+Credits: 3

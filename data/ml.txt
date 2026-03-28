@@ -1,0 +1,11 @@
+Course: CS402 - Machine Learning
+
+Prerequisites:
+- CS401 (Artificial Intelligence)
+- CS201 (Data Structures)
+- Mathematics for Computing (Linear Algebra and Probability)
+
+Description:
+Supervised and unsupervised learning, regression, classification, clustering, and evaluation techniques.
+
+Credits: 4

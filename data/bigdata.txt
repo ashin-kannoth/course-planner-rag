@@ -1,0 +1,10 @@
+Course: CS407 - Big Data Analytics
+
+Prerequisites:
+- CS305 (Database Management Systems)
+- CS304 (Computer Networks)
+
+Description:
+Processing large-scale data using distributed systems, Hadoop, Spark, and data analytics techniques.
+
+Credits: 3

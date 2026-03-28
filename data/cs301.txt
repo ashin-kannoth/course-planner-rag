@@ -1,0 +1,7 @@
+Course: CS301 - Design and Analysis of Algorithms
+
+Prerequisites:
+- CS201
+
+Description:
+Sorting, searching, dynamic programming, greedy algorithms.

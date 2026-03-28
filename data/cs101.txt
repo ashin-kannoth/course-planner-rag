@@ -1,0 +1,9 @@
+Course: CS101 - Programming in C
+
+Prerequisites:
+- None
+
+Description:
+Introduction to programming using C language, variables, loops, arrays.
+
+Credits: 3

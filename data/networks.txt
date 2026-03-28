@@ -1,0 +1,9 @@
+Course: CS304 - Computer Networks
+
+Prerequisites:
+- CS201 (Data Structures)
+
+Description:
+Introduction to networking concepts including OSI model, TCP/IP, routing, switching, and protocols.
+
+Credits: 4

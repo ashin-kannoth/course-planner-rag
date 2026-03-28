@@ -1,0 +1,11 @@
+Course: CS305 - Database Management Systems
+
+Prerequisites:
+- CS201
+- OR instructor consent
+
+Co-requisite:
+- CS202
+
+Description:
+Relational databases, SQL, normalization.

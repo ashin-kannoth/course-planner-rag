@@ -1,0 +1,13 @@
+Course: CS401 - Artificial Intelligence
+
+Prerequisites:
+- CS301 (Design and Analysis of Algorithms)
+- CS201 (Data Structures)
+
+Recommended:
+- Basic knowledge of probability
+
+Description:
+Introduction to artificial intelligence concepts including search algorithms, knowledge representation, reasoning, and basic machine learning techniques.
+
+Credits: 3

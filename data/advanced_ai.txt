@@ -1,0 +1,10 @@
+Course: CS410 - Advanced Artificial Intelligence
+
+Prerequisites:
+- CS401 (Artificial Intelligence)
+- CS402 (Machine Learning)
+
+Description:
+Advanced AI topics including deep reinforcement learning, generative models, and AI system design.
+
+Credits: 4

@@ -1,0 +1,7 @@
+Program: BSc Computer Science (Bangalore University)
+
+Requirements:
+- Total credits required: 120
+- Core courses: CS101, CS201, CS301, DBMS, OS
+- Electives: AI, ML, Web Development
+- Minimum 40% marks required to pass

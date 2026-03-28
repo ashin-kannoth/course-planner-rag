@@ -1,0 +1,6 @@
+Academic Policy:
+
+- Minimum passing marks: 40%
+- Maximum credits per semester: 24
+- A course can be repeated twice
+- Co-requisite courses must be taken in the same semester

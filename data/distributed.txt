@@ -1,0 +1,10 @@
+Course: CS406 - Distributed Systems
+
+Prerequisites:
+- CS303 (Operating Systems)
+- CS304 (Computer Networks)
+
+Description:
+Concepts of distributed computing including distributed architectures, consistency, fault tolerance, and distributed algorithms.
+
+Credits: 4
